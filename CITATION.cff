@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
-title: "U.S. Vet Prices, December 2026"
+title: "U.S. Vet Prices, December 2026 (release 2)"
 authors:
   - name: "PetPlanWise"
     website: "https://petplanwise.com/"
-version: "2026-12"
-date-released: "2026-12-13"
+version: "2026-12-r2"
+date-released: "2026-12-24"
 license: CC-BY-4.0
-url: "https://petplanwise.com/data/#release-2026-12"
+url: "https://petplanwise.com/vet-price-report/"
 repository-code: "https://github.com/mlanon7/us-vet-price-data"
 abstract: "Median, quartile and range of prices posted on U.S. veterinary clinic websites for seven services, by state and clinic group, with the number of clinics behind each figure. Collected December 2026."
 keywords:
